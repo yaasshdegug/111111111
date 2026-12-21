@@ -1,14 +1,14 @@
 name: pushname
 on: 
   push:
-    branch: 
+    branches: 
       - main
   pull_request:
-    branch: 
+    branches: 
       - main
 jobs:
-  pushjob
-  runs_on: ubuntu-latest
-  steps:
-    - name: pushrun
-      run: echo "first job"
+  pushjob:
+    runs-on: ubuntu-latest
+    steps:
+      - name: pushrun
+        run: echo "first job"
