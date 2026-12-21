@@ -1,0 +1,9 @@
+name: ci/cd
+on: workflow_dispatch
+jobs:
+  first: 
+    name: variables
+    runs-on: ubuntu-latest
+    steps: 
+      - name: variablerun
+        run: echo "Hello, ${{ vars.name }}"
