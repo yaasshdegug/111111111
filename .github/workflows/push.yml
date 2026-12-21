@@ -3,11 +3,11 @@ on:
   push:
     branch: 
       - main
-  pull_requests:
+  pull_request:
     branch: 
       - main
 jobs:
-  name: pushjob
+  pushjob
   runs_on: ubuntu-latest
   steps:
     - name: pushrun
