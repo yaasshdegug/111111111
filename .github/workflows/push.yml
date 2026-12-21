@@ -1,0 +1,14 @@
+name: pushname
+on: 
+  push:
+    branch: 
+      - main
+  pull_requests:
+    branch: 
+      - main
+jobs:
+  name: pushjob
+  runs_on: ubuntu-latest
+  steps:
+    - name: pushrun
+      run: echo "first job"
